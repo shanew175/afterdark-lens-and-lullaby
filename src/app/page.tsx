@@ -11,17 +11,18 @@ const INQUIRY_URL =
 const BOOKING_STEPS = [
   {
     label: "01 / INQUIRE",
-    description: "Share your date window and South Florida neighborhood.",
+    description:
+      "Share your date window and South Florida neighborhood. We'll pick a route and time it around the sunset forecast.",
   },
   {
     label: "02 / LOCK IN",
     description:
-      "Sign the short digital agreement, reserve your evening, and complete a 3-minute vibe survey.",
+      "Sign the short digital agreement, reserve your evening with a retainer, and fill out a 3-minute vibe survey. We'll send over a field guide and your personalized twilight game plan.",
   },
   {
     label: "03 / WALK",
     description:
-      "Meet at Golden Hour, wander through Blue Hour into Neon Night. Private gallery delivered in 2–3 weeks.",
+      "Meet at Golden Hour, wander through Blue Hour into Neon Night. Private high-res gallery delivered in 2–3 weeks—ready to download, share, and print.",
   },
 ];
 
@@ -274,6 +275,11 @@ export default function Home() {
                   </div>
                 ))}
               </div>
+              <p className="max-w-3xl pt-2 font-sans text-sm font-normal leading-[1.75] text-text-secondary">
+                Questions about outfits, locations, or feeling awkward in front
+                of a camera? Reach out anytime—before, during, or after booking.
+                Flexible weather rescheduling included.
+              </p>
             </div>
 
             <div className="flex flex-col items-start gap-6">
