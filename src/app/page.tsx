@@ -2,8 +2,28 @@ import FramesGallery from "@/components/FramesGallery";
 import Navbar from "@/components/Navbar";
 import { SELECTED_FRAMES } from "@/data/frames";
 
-const INQUIRY_MAILTO =
+/**
+ * Primary inquiry link — swap this value with a Google Form URL whenever ready.
+ */
+const INQUIRY_URL =
   "mailto:afterdark@lensandlullaby.com?subject=After%20Dark%20Walk%20Inquiry";
+
+const BOOKING_STEPS = [
+  {
+    label: "01 / INQUIRE",
+    description: "Share your date window and South Florida neighborhood.",
+  },
+  {
+    label: "02 / LOCK IN",
+    description:
+      "Sign the short digital agreement, reserve your evening, and complete a 3-minute vibe survey.",
+  },
+  {
+    label: "03 / WALK",
+    description:
+      "Meet at Golden Hour, wander through Blue Hour into Neon Night. Private gallery delivered in 2–3 weeks.",
+  },
+];
 
 const WALK_STEPS = [
   {
@@ -85,7 +105,7 @@ export default function Home() {
             {/* Primary CTA & quiet secondary link */}
             <div className="flex flex-wrap items-center gap-x-8 gap-y-4 pt-2">
               <a
-                href={INQUIRY_MAILTO}
+                href={INQUIRY_URL}
                 className="group inline-flex items-center gap-3 border border-accent-maroon bg-surface/85 px-7 py-3.5 font-sans text-xs font-medium uppercase tracking-[0.2em] text-text-primary transition-colors duration-300 hover:border-accent-halation hover:bg-accent-forest/35"
               >
                 <span>Inquire for a Walk</span>
@@ -234,6 +254,28 @@ export default function Home() {
           className="scroll-mt-20 border-t border-surface-border/75 px-6 pb-12 pt-16 sm:px-10 md:pb-14 md:pt-20"
         >
           <div className="mx-auto flex w-full max-w-6xl flex-col gap-12">
+            {/* Quiet 3-step How Booking Works strip */}
+            <div className="flex flex-col gap-6">
+              <span className="font-mono text-xs uppercase tracking-[0.2em] text-text-secondary">
+                How Booking Works
+              </span>
+              <div className="grid grid-cols-1 gap-8 md:grid-cols-3 md:gap-10">
+                {BOOKING_STEPS.map((step) => (
+                  <div
+                    key={step.label}
+                    className="flex flex-col gap-3 border-t border-surface-border/80 pt-5"
+                  >
+                    <span className="font-mono text-xs uppercase tracking-[0.16em] text-text-secondary/90">
+                      {step.label}
+                    </span>
+                    <p className="font-sans text-[15px] font-normal leading-[1.7] text-text-primary/90">
+                      {step.description}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
             <div className="flex flex-col items-start gap-6">
               <span className="inline-flex items-center gap-2.5 font-mono text-xs uppercase tracking-[0.2em] text-accent-halation">
                 <span
@@ -250,7 +292,7 @@ export default function Home() {
 
               <div className="flex flex-wrap items-center gap-x-8 gap-y-4 pt-1">
                 <a
-                  href={INQUIRY_MAILTO}
+                  href={INQUIRY_URL}
                   className="group inline-flex items-center gap-3 border border-accent-maroon bg-surface/90 px-7 py-3.5 font-mono text-[12px] font-normal tracking-[0.06em] text-text-primary transition-colors duration-300 hover:border-accent-halation hover:bg-accent-forest/35"
                 >
                   <span>afterdark@lensandlullaby.com</span>
@@ -271,10 +313,17 @@ export default function Home() {
                   @lensandlullaby.afterdark ↗
                 </a>
               </div>
+
+              <p className="font-mono text-xs font-normal tracking-[0.04em] text-text-secondary/80">
+                ~90-minute twilight walk · Curated high-res digital gallery ·
+                Limited Winter/Spring availability
+              </p>
             </div>
 
-            <div className="flex flex-col gap-3 border-t border-surface-border/75 pt-6 font-mono text-xs font-normal tracking-[0.06em] text-text-secondary sm:flex-row sm:items-center sm:justify-between">
-              <span>© 2026 Lens &amp; Lullaby | After Dark</span>
+            <div className="flex flex-col gap-3 border-t border-surface-border/75 pt-10 font-mono text-xs font-normal tracking-[0.06em] text-text-secondary/85 sm:flex-row sm:items-center sm:justify-between">
+              <span>
+                © 2026 Lens &amp; Lullaby · All photographs by Shane Williams
+              </span>
               <span>afterdark.lensandlullaby.com</span>
             </div>
           </div>
