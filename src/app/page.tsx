@@ -6,7 +6,7 @@ import { SELECTED_FRAMES } from "@/data/frames";
  * Primary inquiry link — swap this value with a Google Form URL whenever ready.
  */
 const INQUIRY_URL =
-  "mailto:afterdark@lensandlullaby.com?subject=After%20Dark%20Walk%20Inquiry";
+  "https://docs.google.com/forms/d/e/1FAIpQLSf85CY_uhW6D_zElDUkZvt01nIaLih6N60r-QK8w-Q-Fcmg_A/viewform?usp=dialog";
 
 const BOOKING_STEPS = [
   {
@@ -106,7 +106,7 @@ export default function Home() {
             {/* Primary CTA & quiet secondary link */}
             <div className="flex flex-wrap items-center gap-x-8 gap-y-4 pt-2">
               <a
-                href={INQUIRY_URL}
+                href="#inquire"
                 className="group inline-flex items-center gap-3 border border-accent-maroon bg-surface/85 px-7 py-3.5 font-sans text-xs font-medium uppercase tracking-[0.2em] text-text-primary transition-colors duration-300 hover:border-accent-halation hover:bg-accent-forest/35"
               >
                 <span>Inquire for a Walk</span>
@@ -134,9 +134,12 @@ export default function Home() {
               <span className="text-accent-halation">→</span> BLUE HOUR{" "}
               <span className="text-accent-cobalt">→</span> NEON NIGHT
             </span>
-            <span className="hidden text-xs tracking-[0.2em] text-text-secondary sm:inline md:text-sm">
+            <a
+              href="#inquire"
+              className="hidden text-xs tracking-[0.2em] text-text-secondary transition-colors duration-200 hover:text-text-primary sm:inline md:text-sm"
+            >
               INQUIRE FOR RATES
-            </span>
+            </a>
           </div>
         </section>
 
@@ -296,12 +299,14 @@ export default function Home() {
                 <span className="italic text-accent-halation">after dark.</span>
               </h2>
 
-              <div className="flex flex-wrap items-center gap-x-8 gap-y-4 pt-1">
+              <div className="flex flex-col items-start gap-4 pt-1">
                 <a
                   href={INQUIRY_URL}
-                  className="group inline-flex items-center gap-3 border border-accent-maroon bg-surface/90 px-7 py-3.5 font-mono text-[12px] font-normal tracking-[0.06em] text-text-primary transition-colors duration-300 hover:border-accent-halation hover:bg-accent-forest/35"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group inline-flex items-center gap-3 border border-accent-maroon bg-surface/90 px-7 py-3.5 font-sans text-xs font-medium uppercase tracking-[0.2em] text-text-primary transition-colors duration-300 hover:border-accent-halation hover:bg-accent-forest/35"
                 >
-                  <span>afterdark@lensandlullaby.com</span>
+                  <span>Inquire About a Session</span>
                   <span
                     aria-hidden="true"
                     className="text-accent-halation transition-transform duration-300 group-hover:translate-x-0.5"
@@ -310,14 +315,24 @@ export default function Home() {
                   </span>
                 </a>
 
-                <a
-                  href="https://instagram.com/lensandlullaby.afterdark"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="font-mono text-[12px] font-normal tracking-[0.06em] text-text-secondary transition-colors hover:text-accent-halation"
-                >
-                  @lensandlullaby.afterdark ↗
-                </a>
+                <p className="font-sans text-sm font-normal text-text-secondary">
+                  Just have a question? Email{" "}
+                  <a
+                    href="mailto:afterdark@lensandlullaby.com"
+                    className="text-text-primary/90 underline decoration-surface-border underline-offset-4 transition-colors hover:text-accent-halation hover:decoration-accent-halation/60"
+                  >
+                    afterdark@lensandlullaby.com
+                  </a>{" "}
+                  or DM{" "}
+                  <a
+                    href="https://instagram.com/lensandlullaby.afterdark"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-text-primary/90 underline decoration-surface-border underline-offset-4 transition-colors hover:text-accent-halation hover:decoration-accent-halation/60"
+                  >
+                    @lensandlullaby.afterdark
+                  </a>
+                </p>
               </div>
 
               <p className="font-mono text-xs font-normal tracking-[0.04em] text-text-secondary/80">
