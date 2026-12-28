@@ -104,3 +104,32 @@ body {
       #0A0D0C 100%
     );
 }
+
+/* Print-ready 1-page PDF export styling (e.g. /field-guide) */
+@page {
+  size: letter portrait;
+  margin: 0.45in;
+}
+
+@media print {
+  html,
+  body {
+    background-color: #0A0A0C !important;
+    color: #F2EFE9 !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .film-grain {
+    display: none !important;
+  }
+
+  .field-guide-shell,
+  .field-guide-sheet {
+    background-color: #0A0A0C !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
