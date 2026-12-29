@@ -186,7 +186,7 @@ export default function FieldGuidePage() {
               @lensandlullaby.afterdark
             </a>
           </span>
-          <span>© 2026 Lens &amp; Lullaby</span>
+          <span className="whitespace-nowrap">© 2026 Lens &amp; Lullaby</span>
         </footer>
       </article>
     </div>

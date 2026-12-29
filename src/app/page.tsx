@@ -248,6 +248,25 @@ export default function Home() {
                 hour and streetlights take over—holding onto the small gestures,
                 warm window reflections, and unhurried pace of a real night out.
               </p>
+              <p className="mt-6 max-w-2xl text-[#F2EFE9]/90 leading-relaxed">
+                <strong className="font-medium text-[#D99B52]">
+                  After Dark is a passion project—not my full-time job.
+                </strong>{" "}
+                I do this because I genuinely love people and the quiet magic of
+                a good photograph. Keeping it small means I only take on a
+                handful of walks each month—so when we&apos;re out there
+                together, there&apos;s no rush, just room to breathe, laugh, and
+                be completely yourselves.
+              </p>
+              <p className="mt-4 max-w-2xl text-[#F2EFE9]/90 leading-relaxed">
+                Every kind of love belongs in this light—across all genders,
+                identities, and stories. If your heritage has its own way of
+                dressing for the evening—the drape of an Indian sari catching
+                the breeze, bold West African Ankara prints, vibrant Haitian
+                lace, heirloom gold glowing under a streetlamp, or your favorite
+                tailored wear—bring it with you. I want these frames to hold all
+                the warmth, history, and texture of who you really are.
+              </p>
             </div>
           </div>
         </section>
