@@ -57,7 +57,7 @@ export default function FieldGuidePage() {
 
       {/* Printable 1-page Twilight Field Guide sheet */}
       <article
-        className="field-guide-sheet mx-auto my-6 flex w-full max-w-[7.6in] flex-col justify-between gap-7 border border-[#242428] bg-[#0A0A0C] px-8 py-9 sm:px-11 sm:py-10 print:my-0 print:max-h-[10.5in] print:max-w-none print:gap-4 print:overflow-hidden print:border-0 print:px-0 print:py-6"
+        className="field-guide-sheet mx-auto my-6 flex w-full max-w-[7.6in] flex-col justify-between gap-7 border border-[#242428] bg-[#0A0A0C] px-8 py-9 sm:px-11 sm:py-10 print:my-0 print:max-h-[10.5in] print:max-w-none print:gap-4 print:overflow-hidden print:border-0 print:px-12 print:py-10"
         style={{
           backgroundImage:
             "radial-gradient(56% 24% at 88% 4%, rgba(217, 155, 82, 0.14) 0%, rgba(10, 10, 12, 0) 72%), radial-gradient(60% 28% at 12% 46%, rgba(58, 80, 107, 0.18) 0%, rgba(10, 10, 12, 0) 76%), radial-gradient(48% 22% at 86% 92%, rgba(200, 90, 83, 0.12) 0%, rgba(10, 10, 12, 0) 74%)",
@@ -186,7 +186,9 @@ export default function FieldGuidePage() {
               @lensandlullaby.afterdark
             </a>
           </span>
-          <span className="whitespace-nowrap">© 2026 Lens &amp; Lullaby</span>
+          <span className="whitespace-nowrap print:text-[10px]">
+            © 2026 Lens &amp; Lullaby
+          </span>
         </footer>
       </article>
     </div>

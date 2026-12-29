@@ -3,7 +3,7 @@ import Link from "next/link";
 import SavePdfButton from "@/components/SavePdfButton";
 
 export const metadata: Metadata = {
-  title: "Your Twilight Game Plan — Lens & Lullaby | After Dark",
+  title: "Your Walk After Dark — Lens & Lullaby | After Dark",
   description:
     "Shaun & Mani · Friday, January 1, 2027 · Fort Lauderdale twilight walk schedule.",
   robots: {
@@ -55,7 +55,7 @@ export default function ItineraryPage() {
 
       {/* Printable 1-page Twilight Schedule sheet */}
       <article
-        className="field-guide-sheet mx-auto my-6 flex w-full max-w-[7.6in] flex-col justify-between gap-7 border border-[#242428] bg-[#0A0A0C] px-8 py-9 sm:px-11 sm:py-10 print:my-0 print:max-h-[10.5in] print:max-w-none print:gap-4 print:overflow-hidden print:border-0 print:px-0 print:py-6"
+        className="field-guide-sheet mx-auto my-6 flex w-full max-w-[7.6in] flex-col justify-between gap-7 border border-[#242428] bg-[#0A0A0C] px-8 py-9 sm:px-11 sm:py-10 print:my-0 print:max-h-[10.5in] print:max-w-none print:gap-4 print:overflow-hidden print:border-0 print:px-12 print:py-10"
         style={{
           backgroundImage:
             "radial-gradient(56% 24% at 88% 4%, rgba(217, 155, 82, 0.14) 0%, rgba(10, 10, 12, 0) 72%), radial-gradient(60% 28% at 12% 48%, rgba(58, 80, 107, 0.18) 0%, rgba(10, 10, 12, 0) 76%), radial-gradient(48% 22% at 86% 92%, rgba(200, 90, 83, 0.12) 0%, rgba(10, 10, 12, 0) 74%)",
@@ -73,8 +73,8 @@ export default function ItineraryPage() {
           </div>
 
           <h1 className="font-serif text-[2.65rem] font-light leading-[1.03] tracking-[-0.02em] text-[#F2EFE9] sm:text-[3.1rem] print:text-[2.65rem]">
-            Your Twilight{" "}
-            <span className="italic text-[#D99B52]">Game Plan</span>
+            Your Walk{" "}
+            <span className="italic text-[#D99B52]">After Dark</span>
           </h1>
 
           <p className="font-mono text-[12px] font-normal tracking-[0.04em] text-[#9A968E] print:text-[11px]">
@@ -126,7 +126,7 @@ export default function ItineraryPage() {
 
         {/* Footer */}
         <footer className="border-t border-[#242428] pt-5 font-mono text-[11px] tracking-[0.05em] text-[#9A968E] print:pt-3.5 print:text-[10px]">
-          <span className="whitespace-nowrap">
+          <span className="whitespace-nowrap print:text-[10px]">
             afterdark.lensandlullaby.com · afterdark@lensandlullaby.com ·
             @lensandlullaby.afterdark
           </span>
