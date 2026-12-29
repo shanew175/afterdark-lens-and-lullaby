@@ -252,8 +252,8 @@ export default function Home() {
                 <strong className="font-medium text-[#D99B52]">
                   After Dark is a passion project—not my full-time job.
                 </strong>{" "}
-                I do this because I genuinely love people and the quiet magic of
-                a good photograph. Keeping it small means I only take on a
+                It exists purely for the craft of documenting your true selves,
+                cinematically. Keeping it small means I only take on a
                 handful of walks each month—so when we&apos;re out there
                 together, there&apos;s no rush, just room to breathe, laugh, and
                 be completely yourselves.
