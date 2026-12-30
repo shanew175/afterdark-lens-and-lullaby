@@ -1,3 +1,4 @@
+import Footer from "@/components/Footer";
 import FramesGallery from "@/components/FramesGallery";
 import Navbar from "@/components/Navbar";
 import { SELECTED_FRAMES } from "@/data/frames";
@@ -271,10 +272,10 @@ export default function Home() {
           </div>
         </section>
 
-        {/* 5. INQUIRE & FOOTER */}
-        <footer
+        {/* 5. INQUIRE */}
+        <section
           id="inquire"
-          className="scroll-mt-20 border-t border-surface-border/75 px-6 pb-12 pt-16 sm:px-10 md:pb-14 md:pt-20"
+          className="scroll-mt-20 border-t border-surface-border/75 px-6 pb-16 pt-16 sm:px-10 md:pb-20 md:pt-20"
         >
           <div className="mx-auto flex w-full max-w-6xl flex-col gap-12">
             {/* Quiet 3-step How Booking Works strip */}
@@ -359,16 +360,11 @@ export default function Home() {
                 Limited Winter/Spring availability
               </p>
             </div>
-
-            <div className="flex flex-col gap-3 border-t border-surface-border/75 pt-10 font-mono text-xs font-normal tracking-[0.06em] text-text-secondary/85 sm:flex-row sm:items-center sm:justify-between">
-              <span>
-                © 2026 Lens &amp; Lullaby · All photographs by Shane Williams
-              </span>
-              <span>afterdark.lensandlullaby.com</span>
-            </div>
           </div>
-        </footer>
+        </section>
       </main>
+
+      <Footer />
     </div>
   );
 }
