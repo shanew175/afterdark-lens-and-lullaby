@@ -29,17 +29,23 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Lens & Lullaby | After Dark — by Shane Williams",
+  title: "Lens & Lullaby | After Dark — South Florida Couples Photography",
   description:
-    "Unscripted twilight walks for couples, friends, and small groups. Real people, real light—just as the night unfolds. Based in South Florida, open to travel.",
+    "Unscripted twilight walks for couples, friends, and small groups. Real people, real light—just as the night unfolds.",
   metadataBase: new URL("https://afterdark.lensandlullaby.com"),
   openGraph: {
-    title: "Lens & Lullaby | After Dark",
+    title: "Lens & Lullaby | After Dark — South Florida Couples Photography",
     description:
       "Unscripted twilight walks for couples, friends, and small groups. Real people, real light—just as the night unfolds.",
     url: "https://afterdark.lensandlullaby.com",
     siteName: "Lens & Lullaby | After Dark",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Lens & Lullaby | After Dark — South Florida Couples Photography",
+    description:
+      "Unscripted twilight walks for couples, friends, and small groups. Real people, real light—just as the night unfolds.",
   },
 };
 
